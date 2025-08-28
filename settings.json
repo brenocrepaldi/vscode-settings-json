@@ -1,0 +1,154 @@
+{
+	// ==========================
+	// CONFIGURAÇÕES GERAIS DO EDITOR
+	// ==========================
+	"editor.fontFamily": "Hack", // Fonte principal do editor
+	"editor.fontSize": 16, // Tamanho da fonte
+	"editor.lineHeight": 1.6, // Altura da linha
+	"editor.tabSize": 2, // Tamanho do tab
+	"editor.wordWrap": "on", // Quebra de linha automática
+	"editor.fontLigatures": true, // Habilita ligaturas
+	"editor.linkedEditing": true, // Edição ligada de tags HTML/JSX
+	"editor.formatOnSave": false, // Não formata automaticamente ao salvar
+	"editor.renderLineHighlight": "gutter", // Destaca a linha atual na gutter
+	"editor.rulers": [100, 120], // Guias visuais de largura
+	"editor.minimap.enabled": false, // Desativa minimapa
+	"editor.semanticHighlighting.enabled": false, // Desativa destaque semântico
+	"editor.inlineSuggest.edits.showCollapsed": true, // Sugestões inline
+	"editor.unicodeHighlight.allowedCharacters": {
+		"–": true
+	},
+
+	// ==========================
+	// CONFIGURAÇÕES DE WORKBENCH (Tema, ícones, layout)
+	// ==========================
+	"workbench.colorTheme": "Night Owl", // Tema do editor
+	"workbench.iconTheme": "material-icon-theme", // Tema de ícones
+	"material-icon-theme.activeIconPack": "react", // Pack de ícones do material-icon-theme
+	"workbench.activityBar.location": "top", // Barra de atividade no topo
+	"workbench.statusBar.visible": true, // Barra de status visível
+	"workbench.startupEditor": "newUntitledFile", // Editor inicial ao abrir VSCode
+
+	// ==========================
+	// EXPLORER
+	// ==========================
+	"explorer.confirmDragAndDrop": false,
+	"explorer.confirmDelete": false,
+	"explorer.compactFolders": false,
+	"explorer.confirmPasteNative": false,
+
+	// ==========================
+	// TERMINAL
+	// ==========================
+	"terminal.integrated.env.windows": {},
+	"terminal.integrated.enableMultiLinePasteWarning": "never",
+	"terminal.integrated.suggest.enabled": true,
+	"terminal.integrated.suggest.quickSuggestions.commands": "on",
+	"terminal.integrated.suggest.quickSuggestions.arguments": "on",
+	"terminal.integrated.suggest.quickSuggestions.unknown": "off",
+	"terminal.integrated.suggest.inlineSuggestion": "alwaysOnTop",
+
+	// ==========================
+	// TYPESCRIPT / JAVASCRIPT
+	// ==========================
+	"typescript.updateImportsOnFileMove.enabled": "always",
+	"javascript.updateImportsOnFileMove.enabled": "always",
+	"[typescript]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+	"[typescriptreact]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+	"[javascript]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+	"[javascriptreact]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+
+	// ==========================
+	// PYTHON
+	// ==========================
+	"python.createEnvironment.trigger": "off",
+	"python.defaultInterpreterPath": "c:\\Python313\\python.exe",
+	"pylint.args": ["--reports", "12", "--disableC0114", "--disableC0115", "--disableC0116"],
+	"isort.args": ["--profile", "black"],
+	"[python]": {
+		"editor.formatOnSave": false,
+		"editor.defaultFormatter": "ms-python.black-formatter",
+		"editor.codeActionsOnSave": { "source.organizeImports": "never" }
+	},
+
+	// ==========================
+	// C / C++ / CMAKE
+	// ==========================
+	"[cpp]": { "editor.defaultFormatter": "ms-vscode.cpptools" },
+	"c-cpp-compile-run.run-in-external-terminal": true,
+	"cmake.configureOnOpen": true,
+
+	// ==========================
+	// CSS / HTML / PRISMA / POSTCSS / ENV
+	// ==========================
+	"[css]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+	"[html]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+	"[prisma]": { "editor.formatOnSave": true },
+	"[postcss]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+	"[env]": { "editor.defaultFormatter": "IronGeek.vscode-env" },
+	"[json]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+	"[jsonc]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+
+	// ==========================
+	// GIT / GITLENS
+	// ==========================
+	"git.enabled": true,
+	"git.decorations.enabled": true,
+	"git.suggestSmartCommit": false,
+	"git.confirmSync": false,
+	"git.autoRepositoryDetection": true,
+	"git.detectSubmodules": true,
+	"git.repositoryScanMaxDepth": 3,
+	"git.scanRepositories": [
+		"C:\\Users\\gaiac\\Desktop\\projects\\netsafe\\backend",
+		"C:\\Users\\gaiac\\Desktop\\projects\\netsafe\\frontend"
+	],
+	"gitlens.views.contributors.showAllBranches": true,
+	"gitlens.graph.minimap.additionalTypes": ["localBranches", "stashes", "remoteBranches", "tags"],
+
+	// ==========================
+	// FORMATADORES / PRETTIER
+	// ==========================
+	"prettier.useTabs": true,
+	"prettier.printWidth": 100,
+	"prettier.singleQuote": true,
+	"editor.codeActionsOnSave": { "source.fixAll.eslint": "explicit" },
+
+	// ==========================
+	// EXTENSÕES / UTILITÁRIOS
+	// ==========================
+	"liveServer.settings.donotShowInfoMsg": true,
+	"chatgpt.lang": "en",
+	"vsicons.dontShowNewVersionMessage": true,
+	"symbols.hidesExplorerArrows": false,
+	"symbols.folders.associations": { "controllers": "folder-providers" },
+	"apc.electron.titleBarStyle": "hiddenInset",
+	"apc.header.height": 36,
+	"apc.listRow.height": 24,
+	"apc.font.family": "Inter",
+	"apc.stylesheet": { ".editor-actions": "display: none" },
+	"tailwindCSS.experimental.classRegex": [
+		["([\"'`][^\"'`]*.*?[\"'`])", "[\"'`]([^\"'`]*).*?[\"'`]"]
+	],
+	"multiCommand.commands": [
+		{
+			"command": "multiCommand.openTerminals",
+			"sequence": [
+				{ "command": "workbench.action.terminal.new" },
+				{ "command": "workbench.action.terminal.sendSequence", "args": { "text": "npm run dev\n" } }
+			]
+		}
+	],
+	"jdk.jdkhome": "c:\\Users\\gaiac\\Desktop\\semestre 5\\POO\\prática\\Oracle_JDK-22",
+	"settingsSync.ignoredSettings": [],
+	"console-ninja.featureSet": "Community",
+	"task.allowAutomaticTasks": "on",
+	"window.zoomLevel": 0,
+	"window.commandCenter": false,
+	"window.menuBarVisibility": "compact",
+	"security.workspace.trust.untrustedFiles": "open",
+	"biome.enabled": false,
+	"githubPullRequests.createOnPublishBranch": "never",
+	"docker.extension.dockerEngineAvailabilityPrompt": false,
+	"github.copilot.nextEditSuggestions.enabled": true
+}
